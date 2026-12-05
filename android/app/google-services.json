@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "520473380823",
+    "project_id": "easypay-campus-wallet",
+    "storage_bucket": "easypay-campus-wallet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520473380823:android:8957bfaee98a8db30ded92",
+        "android_client_info": {
+          "package_name": "com.example.easypay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUu9R0ewFkTz-8hIFt5cAhuCQokdAx1Sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
